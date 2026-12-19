@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Balladeer
+Comment=YouTube Music, no sign-in
+Icon=harbour-balladeer
+Exec=harbour-balladeer
+X-Nemo-Application-Type=silica-qt5
+
+[X-Sailjail]
+# Runs a Python backend and writes downloads to ~/Music; sideloaded like the other 8020 apps.
+Sandboxing=Disabled
+OrganizationName=org.isaakrichards
+ApplicationName=harbour-balladeer

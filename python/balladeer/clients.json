@@ -1,0 +1,34 @@
+{
+ "revision": 1,
+ "note": "InnerTube player clients tried in order. Values track yt-dlp's no-JS clients. Bump revision when editing; phones pull this file from the repo once a day.",
+ "clients": [
+  {
+   "name": "visionos",
+   "enabled": true,
+   "clientName": "VISIONOS",
+   "clientVersion": "1.02",
+   "clientId": 101,
+   "deviceMake": "Apple",
+   "deviceModel": "RealityDevice17,1",
+   "osName": "visionOS",
+   "osVersion": "26.5.23O471",
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15",
+   "host": "www.youtube.com",
+   "chunked": true
+  },
+  {
+   "name": "tv_samsung",
+   "enabled": true,
+   "clientName": "TVHTML5",
+   "clientVersion": "5.20260707",
+   "clientId": 7,
+   "deviceMake": "Samsung",
+   "deviceModel": "UKS9800",
+   "osName": "Tizen",
+   "osVersion": "2.4.0",
+   "userAgent": "Mozilla/5.0 (SMART-TV; Linux; Tizen 2.4.0) AppleWebKit/538.1 (KHTML, like Gecko) Version/2.4.0 TV Safari/538.1",
+   "host": "www.youtube.com",
+   "chunked": true
+  }
+ ]
+}
